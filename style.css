@@ -1,0 +1,151 @@
+.header-section{
+    width: 80%;
+    margin-inline: auto;
+    border-radius: 20px;
+    color: aliceblue;
+    background-color: darkblue;
+    text-align: center;
+    padding: 40px; 
+   
+    
+}
+.header-section a{
+    color: aliceblue;
+    text-decoration: none;
+}
+.header-section button{
+    background-color: darkblue;
+    border-radius: 30px;
+    padding: 15px;
+    border-style:groove ;
+}
+.about-section{
+    width: 80%;
+    margin-inline: auto;
+    border-radius: 20px;
+    /* background-color: aqua;   */
+    font:bold;
+}
+.img-about img{
+    width: 100%;
+     border-radius: 50%;
+}
+.img-about{
+    width: 10%;
+    margin-left: 20px;
+    margin-right: 20px;
+   
+}
+.img-about,.p-about{
+     float: left;
+}
+.clear{
+    clear: both;
+}
+.p-about a{
+    text-decoration: none;
+    color: aliceblue;
+}
+.p-about button{
+    padding: 15px;
+    border-radius: 5px;
+    background-color: darkblue;
+    
+}
+.p-about span{
+    color: darkblue;
+}
+
+.Skills-section{
+   
+    width: 80%;
+    margin-inline: auto;
+    border-radius: 20px;
+    
+}
+.skill{
+    width: 24%;
+    /* background-color: gray; */
+    float: left;
+    /* box-sizing:border-box; */
+}
+.clear{
+    clear: both;
+}
+.experiance-section1{
+    border: 1 solid black;
+}
+.experince-section{
+     /* background-color: cadetblue; */
+      width: 80%;
+    margin-inline: auto;
+    border-radius: 20px;
+    }
+    .img-sec1 img{
+        width: 100%;
+    }
+    .img-sec1{
+       width: 10%; 
+    }
+     .p-sec1{
+        margin-left: 20px;
+     }
+    .img-sec1 , .p-sec1{
+        float: left;
+        /* width: 50%; */
+    }
+    .clear{
+        clear: both;
+    }
+    .img-sec2 img{
+        width: 100%;
+    }
+    .img-sec2{
+        width: 10%;
+    }
+    .p-sec2{
+        margin-left: 10px;
+    }
+    .img-sec2, .p-sec2{
+        float: left;
+    }
+    .clear{
+        clear: both;
+    }
+    .experince-section a{
+        text-decoration: none;
+    }
+.contact-section{ 
+    background-color: darkblue;
+    color: aliceblue;
+    width: 80%;
+    margin-inline: auto;
+    border-radius: 20px;
+    padding: 10px;
+    
+}
+.contact-section a{
+    display: inline-block;
+    color: aliceblue;
+    text-decoration: none;
+    margin-right: 10px;
+    border: 5px ;
+}
+.end-page{
+    text-align: center;
+    background-color:midnightblue;
+    width: 80%;
+    margin-inline: auto;
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 10px;
+    color: aliceblue;
+
+}
+.end-page a{
+    text-decoration: none;
+    color: aqua;
+    /* border: 1 wheat; */
+}
+    
+
